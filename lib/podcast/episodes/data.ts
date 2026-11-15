@@ -26,8 +26,8 @@ export const data: EpisodeDto[] = [
     datetime: "2026-11-29T18:00:00.000Z",
     thumbnail: "/uploads/logos/nla.png",
     tags: "RAG, NL2SQL, LangGraph, _SQL Engine, pgvector",
-    topic: "Smart Libraries: Integrating RAG & NL2SQL Techniques",
-    topicRichText: "Smart Libraries: Integrating RAG & <span>NL2SQL</span> Techniques",
+    topic: "Smart Libraries: RAG & NL2SQL Technique",
+    topicRichText: "Smart Libraries: RAG & <span>NL2SQL</span> Technique",
     summary: "Keynotes from NLA Conference 2026, Edo State",
     virtualLink: "",
     listeners: 0,
@@ -38,6 +38,7 @@ export const data: EpisodeDto[] = [
         "Information Management for National Enlightenment & Development | NLA",
       url: "nla.org.ng",
     },
+    favorite: true,
     series: "kn",
   },
   {
@@ -57,6 +58,7 @@ export const data: EpisodeDto[] = [
         "Vivid Foods App | Order Online | Pay On Delivery | Apply 25% Discount Voucher",
       url: "github.com/vivid-foods",
     },
+    favorite: true,
     series: "fc",
   },
   {
@@ -76,7 +78,6 @@ export const data: EpisodeDto[] = [
       url: "dev-null.sh",
     },
     series: "fc",
-    favorite: true,
     _notes: { nunomaduro: "https://youtu.be/fNPkdMt2Eqw" },
   },
   {
