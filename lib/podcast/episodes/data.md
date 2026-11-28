@@ -2,6 +2,45 @@
 import { EpisodeDto } from "./types";
 
 export const data: EpisodeDto[] = [
+    {
+    id: 40,
+    datetime: "2026-12-06T18:00:00.000Z",
+    thumbnail: "/uploads/logos/5n6s.png",
+    tags: "ATS Screening, Soft Skills, Cultural Fit",
+    topic: "AI-Enabled Hiring & Human Judgement",
+    guests: [28],
+    virtualLink: "",
+    listeners: 0,
+    liveListeners: 0,
+    meta: {
+      src: "/uploads/logos/5n6s.png",
+      title:
+        "Corporate Wears | Asoebi | Two-Piece | Hair Accessories | Bonnets | Scrunchies",
+      url: "5and6_stitches",
+      social: "ig",
+    },
+    series: "fc",
+  },
+    {
+    id: 38,
+    datetime: "2026-11-22T18:00:00.000Z",
+    thumbnail: "/uploads/logos/vivid.png",
+    tags: "Discovery, Scoping, Timelines, Story Points",
+    topic: "Scrum Ceremonies, Jollof Rice & Beans",
+    summary: "LIVE Sprint Planning session on Vivid Foods App",
+    guests: [27],
+    virtualLink: "",
+    listeners: 0,
+    liveListeners: 0,
+    meta: {
+      src: "/uploads/logos/vivid.png",
+      title:
+        "Vivid Foods App | Order Online | Pay On Delivery | Apply 25% Discount Voucher",
+      url: "github.com/vivid-foods",
+    },
+    favorite: true,
+    series: "fc",
+  },
   {
     id: 38,
     datetime: "2026-11-29T18:00:00.000Z",
