@@ -11,8 +11,8 @@ export const data: EpisodeDto[] = [
     topicRichText: "Smart Libraries: RAG & <span>NL2SQL</span> Technique",
     summary: "Keynotes from NLA Conference 2026, Edo State",
     virtualLink: "https://x.com/i/spaces/1OdQNypOAlVJld",
-    listeners: 0,
-    liveListeners: 0,
+    listeners: 4,
+    liveListeners: 4,
     meta: {
       src: "/uploads/logos/nla.png",
       title:
