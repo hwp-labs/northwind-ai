@@ -10,7 +10,7 @@ export const data: EpisodeDto[] = [
     topic: "Smart Libraries: RAG & NL2SQL Technique",
     topicRichText: "Smart Libraries: RAG & <span>NL2SQL</span> Technique",
     summary: "Keynotes from NLA Conference 2026, Edo State",
-    virtualLink: "",
+    virtualLink: "https://x.com/i/spaces/1OdQNypOAlVJld",
     listeners: 0,
     liveListeners: 0,
     meta: {
