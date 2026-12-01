@@ -4,7 +4,7 @@ import { EpisodeMeta } from "./meta";
 export const data: EpisodeDto[] = [
   {
     id: 38,
-    datetime: "2026-11-29T18:00:00.000Z",
+    datetime: "2026-11-29T19:30:00.000Z",
     thumbnail: "/uploads/logos/nla.png",
     tags: "RAG, NL2SQL, LangGraph, _SQL Engine, pgvector",
     topic: "Smart Libraries: RAG & NL2SQL Technique",

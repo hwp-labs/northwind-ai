@@ -62,7 +62,7 @@ export const MonthlyPostCard = ({ page }: Props) => {
           </div>
           <figcaption
             className={clsx(
-              "font-f3 -ml-9 bg-clip-text text-center text-[340px] leading-72 font-bold text-transparent uppercase",
+              "font-f3 -ml-7 bg-clip-text text-center text-[340px] leading-72 font-bold text-transparent uppercase",
               "bg-gradient-to-b from-[#90c9ca]",
             )}
           >
