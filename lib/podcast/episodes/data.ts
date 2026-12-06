@@ -3,6 +3,26 @@ import { EpisodeMeta } from "./meta";
 
 export const data: EpisodeDto[] = [
   {
+    id: 39,
+    datetime: "2026-12-07T15:00:00.000Z",
+    thumbnail: "/uploads/logos/fmcide.jpg",
+    tags: "Design Tokens, Accessibility, Governance, _a11y",
+    topic: "Nigerian Web Design Standards for Public Service",
+    summary: "Keynotes from Devs-In-Government 2026 Finale",
+    virtualPlatform: "yt",
+    virtualLink: "https://youtu.be/x-ynHSW4ShY",
+    listeners: 0,
+    liveListeners: 0,
+    meta: {
+      src: "/uploads/logos/fmcide.jpg",
+      title:
+        "Federal Ministry of Communications, Innovation & Digital Economy | FMCIDE",
+      url: "fmcide.gov.ng",
+    },
+    favorite: true,
+    series: "kn",
+  },
+  {
     id: 38,
     datetime: "2026-11-29T19:30:00.000Z",
     thumbnail: "/uploads/logos/nla.png",
