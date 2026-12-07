@@ -10,7 +10,7 @@ export const data: EpisodeDto[] = [
     topic: "Nigerian Web Design Standards for Public Service",
     summary: "Keynotes from Devs-In-Government 2026 Finale",
     virtualPlatform: "yt",
-    virtualLink: "https://youtu.be/x-ynHSW4ShY",
+    virtualLink: "https://youtube.com/live/fvNB9Q9EpgA",
     listeners: 0,
     liveListeners: 0,
     meta: {
