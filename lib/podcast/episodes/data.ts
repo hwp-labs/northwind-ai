@@ -6,21 +6,27 @@ export const data: EpisodeDto[] = [
     id: 39,
     datetime: "2026-12-07T15:00:00.000Z",
     thumbnail: "/uploads/logos/fmcide.jpg",
-    tags: "Design Tokens, Accessibility, Governance, _a11y",
+    // tags: "Design Tokens, Accessibility, Governance, _a11y",
+    tags: "Foundations, UI Components, Starter Kits",
     topic: "Nigerian Web Design Standards for Public Service",
     summary: "Keynotes from Devs-In-Government 2026 Finale",
     virtualPlatform: "yt",
-    virtualLink: "https://youtube.com/live/fvNB9Q9EpgA",
-    listeners: 0,
-    liveListeners: 0,
+    virtualLink: "https://youtu.be/fvNB9Q9EpgA",
+    listeners: 185,
+    liveListeners: 185,
     meta: {
       src: "/uploads/logos/fmcide.jpg",
-      title:
-        "Federal Ministry of Communications, Innovation & Digital Economy | FMCIDE",
-      url: "fmcide.gov.ng",
+      // title:
+      //   "Federal Ministry of Communications, Innovation & Digital Economy | FMCIDE",
+      title: "Building Blocks for Government MDAs Web Apps and Portals | NITDA | FMCIDE",
+      url: "design.gov.ng",
+
     },
     favorite: true,
     series: "kn",
+    _notes: {
+      yt: "https://youtu.be/fvNB9Q9EpgA",
+    },
   },
   {
     id: 38,
